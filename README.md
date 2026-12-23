@@ -45,6 +45,7 @@ src/
     │   ├── Hero.jsx            # nama, peran, CTA, foto profil
     │   ├── Marquee.jsx         # pita keahlian bergerak
     │   ├── About.jsx           # ringkasan, pendidikan, keahlian
+    │   ├── Projects.jsx        # grid proyek pilihan + screenshot
     │   ├── Experience.jsx      # kartu pengalaman + mock UI parallax
     │   ├── Leadership.jsx      # panel Karang Taruna
     │   └── Contact.jsx         # kontak + formulir pesan
@@ -79,7 +80,11 @@ Efek yang aktif pada foto:
 
 Untuk mengganti foto, timpa `public/profile.jpg` (rasio ideal 4:5, minimal 800×1000 px). Untuk kembali ke placeholder animasi, set `photo: null`.
 
-### 3. Logo perusahaan di pengalaman
+### 3. Proyek pilihan
+
+Daftar proyek ada di field `projects` pada `src/data/profile.js`. Setiap proyek memuat `title`, `type`, `description`, `tags`, `image`, `imageAlt`, dan `link` opsional (isi URL demo bila tersedia; `null` untuk menyembunyikan tombol). Screenshot proyek disimpan di `public/projects/`.
+
+### 4. Logo perusahaan di pengalaman
 
 Logo tampil sebagai badge di samping nama perusahaan pada tiap kartu pengalaman. Siapkan file di folder `public/logos/` dengan nama berikut:
 
@@ -93,11 +98,11 @@ Format yang didukung: PNG, SVG, WebP, atau JPG — sebaiknya transparan dan berb
 
 Badge mengikuti pola kartu: border adaptif, glow radial, dot aksen, dan efek hover. Logo ditampilkan abu-abu secara default lalu kembali ke warna aslinya saat kartu di-hover. Komponen `src/components/ui/CompanyLogo.jsx` otomatis menampilkan monogram inisial (`SJ`, `BNN`, `YB`) sebagai fallback saat file belum ada atau gagal dimuat, jadi tampilan tetap rapi. Logo bersifat dekoratif karena nama perusahaan sudah tertulis sebagai teks — tidak diumumkan dua kali oleh screen reader.
 
-### 4. Formulir kontak
+### 5. Formulir kontak
 
 Formulir bekerja tanpa backend: saat dikirim, form membuka aplikasi email pengunjung dengan subjek dan isi yang sudah terisi, ditujukan ke `dennyalamsyah80@gmail.com`. Jika ingin pengiriman langsung dari website, hubungkan ke layanan seperti Formspree, Resend, atau API sendiri di `handleSubmit` (`src/components/sections/Contact.jsx`).
 
-### 4. Warna & tema
+### 6. Warna & tema
 
 Token warna ada di `src/styles/index.css`:
 

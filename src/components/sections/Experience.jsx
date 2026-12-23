@@ -92,7 +92,7 @@ export default function Experience() {
       <div className="container-page">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <SectionHeading
-            eyebrow="02 — Pengalaman"
+            eyebrow="03 — Pengalaman"
             title={
               <>
                 Jejak kerja yang

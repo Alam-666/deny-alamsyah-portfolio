@@ -5,6 +5,7 @@ import Footer from './components/layout/Footer'
 import Hero from './components/sections/Hero'
 import Marquee from './components/sections/Marquee'
 import About from './components/sections/About'
+import Projects from './components/sections/Projects'
 import Experience from './components/sections/Experience'
 import Leadership from './components/sections/Leadership'
 import Contact from './components/sections/Contact'
@@ -27,6 +28,7 @@ export default function App() {
             <Hero />
             <Marquee />
             <About />
+            <Projects />
             <Experience />
             <Leadership />
             <Contact />

@@ -63,6 +63,57 @@ export const profile = {
     soft: ['Komunikasi', 'Kepemimpinan', 'Kerja Tim', 'Problem Solving', 'Manajemen Waktu', 'Adaptabilitas'],
   },
 
+  projects: [
+    {
+      id: 'legalconnect',
+      number: '01',
+      title: 'LegalConnect',
+      type: 'Platform Konsultasi Hukum',
+      description:
+        'Platform perantara yang menghubungkan customer dengan mitra konsultan hukum sesuai spesialisasi. Dilengkapi asisten AI untuk pemetaan awal kasus, pemilihan lawyer, penjadwalan konsultasi WIB, serta verifikasi pembayaran Midtrans.',
+      image: `${import.meta.env.BASE_URL}projects/legalconnect.png`,
+      imageAlt: 'Halaman beranda LegalConnect dengan pencarian layanan hukum dan ringkasan fitur konsultasi',
+      tags: ['Legal Tech', 'AI Assistant', 'Midtrans', 'Web App'],
+      link: 'https://legal-consulting-platform-61c5.vercel.app/',
+    },
+    {
+      id: 'konfeksi-mandiri-jaya',
+      number: '02',
+      title: 'Konfeksi Mandiri Jaya',
+      type: 'Panel Owner & Operasional',
+      description:
+        'Aplikasi manajemen operasional konfeksi: ringkasan pesanan aktif, piutang dan sisa DP, peringatan stok menipis, SPK produksi, serta laporan laba rugi dalam satu dashboard.',
+      image: `${import.meta.env.BASE_URL}projects/konfeksi-mandiri-jaya.png`,
+      imageAlt: 'Dashboard Konfeksi Mandiri Jaya menampilkan ringkasan pesanan, piutang, stok menipis, dan SPK produksi',
+      tags: ['Dashboard', 'Manajemen Produksi', 'Inventory', 'Laporan Keuangan'],
+      link: 'https://aplikasi-konfeksi.vercel.app/',
+    },
+    {
+      id: 'kaset-pita-666',
+      number: '03',
+      title: 'Kaset Pita 666',
+      type: 'Toko Kaset Pita Analog',
+      description:
+        'Toko daring kaset pita analog Indonesia dan internasional dengan katalog rilisan baru, koleksi langka, editorial, dukungan multi-bahasa ID/EN, serta tampilan kaset 3D interaktif.',
+      image: `${import.meta.env.BASE_URL}projects/kaset-pita-666.png`,
+      imageAlt: 'Halaman beranda Kaset Pita 666 dengan hero Keep the Music Alive dan kaset 3D interaktif',
+      tags: ['E-Commerce', '3D Interaktif', 'Katalog Musik', 'Multi-bahasa'],
+      link: 'https://kaset-pita-666-ivory.vercel.app/',
+    },
+    {
+      id: 'muhammad-marulli',
+      number: '04',
+      title: 'Muhammad Marulli',
+      type: 'Portofolio Desain Grafis',
+      description:
+        'Website portofolio untuk desainer grafis yang menampilkan karya dari klien nyata — travel umrah, katering, apparel, biro jasa, hingga kanal berita — dengan navigasi karya, layanan, dan kontak.',
+      image: `${import.meta.env.BASE_URL}projects/muhammad-marulli.png`,
+      imageAlt: 'Halaman beranda portofolio Muhammad Marulli dengan tipografi besar, foto, dan navigasi karya',
+      tags: ['Portofolio', 'Desain Grafis', 'Landing Page'],
+      link: 'https://marullirulli17-beep.github.io/',
+    },
+  ],
+
   experiences: [
     {
       id: 'sj-official',
@@ -145,6 +196,7 @@ export const profile = {
   navigation: [
     { label: 'Beranda', href: '#home' },
     { label: 'Tentang', href: '#about' },
+    { label: 'Proyek', href: '#projects' },
     { label: 'Pengalaman', href: '#experience' },
     { label: 'Kepemimpinan', href: '#leadership' },
     { label: 'Kontak', href: '#contact' },

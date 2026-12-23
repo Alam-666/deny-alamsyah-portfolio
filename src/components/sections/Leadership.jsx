@@ -34,7 +34,7 @@ export default function Leadership() {
               <Reveal>
                 <div className="flex items-center gap-3">
                   <span className="h-px w-8 bg-[#c6f36a]" aria-hidden="true" />
-                  <p className="font-mono text-[10px] tracking-[0.18em] text-[#c6f36a] uppercase">03 — Kepemimpinan</p>
+                  <p className="font-mono text-[10px] tracking-[0.18em] text-[#c6f36a] uppercase">04 — Kepemimpinan</p>
                 </div>
               </Reveal>
 
