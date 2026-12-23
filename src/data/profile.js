@@ -86,7 +86,7 @@ export const profile = {
       image: `${import.meta.env.BASE_URL}projects/konfeksi-mandiri-jaya.png`,
       imageAlt: 'Dashboard Konfeksi Mandiri Jaya menampilkan ringkasan pesanan, piutang, stok menipis, dan SPK produksi',
       tags: ['Dashboard', 'Manajemen Produksi', 'Inventory', 'Laporan Keuangan'],
-      link: 'https://aplikasi-konfeksi.vercel.app/',
+      link: 'https://aplikasi-konfeksi.vercel.app/login',
     },
     {
       id: 'kaset-pita-666',
