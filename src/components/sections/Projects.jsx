@@ -81,7 +81,7 @@ export default function Projects() {
           <Reveal delay={0.15} className="shrink-0">
             <div className="flex items-center gap-3 font-mono text-[10px] tracking-[0.14em] text-muted uppercase">
               <span className="h-px w-10 bg-line" aria-hidden="true" />
-              04 proyek pilihan
+              05 proyek pilihan
             </div>
           </Reveal>
         </div>

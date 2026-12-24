@@ -112,6 +112,18 @@ export const profile = {
       tags: ['Portofolio', 'Desain Grafis', 'Landing Page'],
       link: 'https://marullirulli17-beep.github.io/',
     },
+    {
+      id: '62sstore',
+      number: '05',
+      title: '62SSTORE',
+      type: 'Toko Tactical E-Money Keychain',
+      description:
+        'Toko online keychain tactical dengan chip e-money tertanam (Mandiri e-Money & BCA Flazz). Menampilkan viewer 3D interaktif, katalog dan varian produk, keranjang, simulasi checkout, lacak pesanan, hingga panel admin dengan analitik penjualan.',
+      image: `${import.meta.env.BASE_URL}projects/62sstore.webp`,
+      imageAlt: 'Halaman beranda 62SSTORE dengan hero Cantol Tap Jalan dan viewer 3D keychain e-money',
+      tags: ['E-Commerce', '3D Interaktif', 'Next.js', 'Three.js'],
+      link: null,
+    },
   ],
 
   experiences: [
